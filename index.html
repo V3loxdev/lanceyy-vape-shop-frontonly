@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lanceyy Vape Shop</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { 500: '#d4a017', 700: '#b27f12' },
+            charcoal: { 900: '#0b0b0c' }
+          },
+          fontFamily: { 'chakra-petch': ['"Chakra Petch"', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0b0b0c] text-white font-chakra-petch">
+
+  <!-- Sliding Diagonals Background -->
+  <div class="bg"></div>
+  <div class="bg bg2"></div>
+  <div class="bg bg3"></div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="fixed w-full z-40">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="assets/images/lance vape shop.png" alt="Lanceyy Vape Shop Logo" class="w-12 h-12 rounded-xl object-contain" />
+        <span class="font-extrabold text-2xl animate-character">Lanceyy Vape Shop</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#products" class="hover:text-gold-500 transition">Products</a>
+        <a href="#about" class="hover:text-gold-500 transition">About</a>
+        <a href="#contact" class="hover:text-gold-500 transition">Contact</a>
+        <button id="cartBtn" class="ml-2 px-4 py-2 rounded-lg glass text-sm flex items-center gap-2 cart-glow">
+          Cart <span id="cartCount" class="ml-1 text-xs badge px-2 py-0.5 rounded-md">0</span>
+        </button>
+      </div>
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden flex items-center">
+        <button id="mobileMenuBtn" class="text-white focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+      </div>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-[#18181b] bg-opacity-90">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+        <a href="#products" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-gold-500 hover:bg-charcoal-900">Products</a>
+        <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-gold-500 hover:bg-charcoal-900">About</a>
+        <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-gold-500 hover:bg-charcoal-900">Contact</a>
+        <button id="mobileCartBtn" class="w-full mt-2 px-4 py-2 rounded-lg glass text-sm flex items-center justify-center gap-2 cart-glow">
+          Cart <span id="mobileCartCount" class="ml-1 text-xs badge px-2 py-0.5 rounded-md">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-28">
+  <!-- HERO SECTION -->
+  <section id="home" class="max-w-7xl mx-auto px-6 lg:px-8 pb-16 flex flex-col items-center text-center" aria-labelledby="hero-title">
+    <div class="ball-reveal-container">
+      <div id="ball"></div>
+      <h1 id="hero-title" class="ball-reveal-text">Smooth hits, bold flavors:
+        <br> Lanceyy Vape Shop.</h1>
+    </div>
+    <p class="text-gray-200 text-lg tracking-wider mt-8 fade-in max-w-2xl subtitle-glow">Curated vapes and premium pods for the modern cloud chaser.</p>
+    <a href="#products" class="animated-border mt-6 inline-block px-6 py-3 rounded-lg text-sm font-semibold glass hover:scale-105 transition">Shop Now</a>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="max-w-7xl mx-auto px-6 lg:px-8 py-12" aria-labelledby="products-title">
+    <h2 id="products-title" class="text-3xl font-extrabold mb-2 text-gold-500 drop-shadow fade-in bounce">Popular Vapes & E-Juices</h2>
+    <p class="mb-6 text-gray-300 text-lg fade-in">Discover the latest authentic vapes, pods, and e-juices in the Philippines!</p>
+    <div class="flex flex-wrap gap-4 mb-6">
+      <select id="brandFilter" class="animated-border p-2 rounded bg-[#18181b] text-white">
+        <option value="">All Brands</option>
+        <option value="SMOK">SMOK</option>
+        <option value="GeekVape">GeekVape</option>
+        <option value="Black Elite">Black Elite</option>
+        <option value="Vaporesso">Vaporesso</option>
+        <option value="Universal">Universal</option>
+      </select>
+      <select id="typeFilter" class="animated-border p-2 rounded bg-[#18181b] text-white">
+        <option value="">All Types</option>
+        <option value="vape">Vape</option>
+        <option value="vape pod">Vape Pod</option>
+        <option value="accessory">Accessory</option>
+        <option value="e-juice">E-Juice</option>
+      </select>
+    </div>
+    <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Products will load here -->
+    </div>
+  </section>
+
+  <!-- ABOUT & CONTACT SECTION -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+      <!-- ABOUT SECTION -->
+      <section id="about" aria-labelledby="about-title">
+        <h3 id="about-title" class="text-3xl font-extrabold mb-4 text-gold-500 drop-shadow">About Our Shop</h3>
+        <p class="text-gray-300 mb-4">
+          Welcome to Lanceyy Vape Shop, your trusted source for premium vaping products and accessories. We are passionate about providing the best selection of authentic vapes, pods, and e-juices to the modern cloud chaser.
+        </p>
+        <p class="text-gray-300">
+          Our mission is to deliver quality, flavor, and satisfaction in every puff. We carefully curate our collection to ensure you get only the best products on the market.
+        </p>
+      </section>
+      <!-- CONTACT SECTION -->
+      <section id="contact" aria-labelledby="contact-title">
+        <h3 id="contact-title" class="text-3xl font-extrabold mb-4 text-gold-500 drop-shadow">Get In Touch</h3>
+        <form id="contactForm" class="grid gap-4">
+          <input name="name" placeholder="Your name" class="p-3 rounded-md bg-transparent border border-[#ffffff10]" required>
+          <input name="email" placeholder="Email" class="p-3 rounded-md bg-transparent border border-[#ffffff10]" required>
+          <textarea name="message" placeholder="Message" class="p-3 rounded-md bg-transparent border border-[#ffffff10]" required></textarea>
+          <button type="submit" class="px-4 py-3 rounded-md bg-gold-500 text-[#08080a] font-semibold hover:bg-gold-700 transition">Send Message</button>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="max-w-7xl mx-auto px-6 py-6 text-gray-400">
+  &copy; <span id="year"></span> Lanceyy Vape Shop
+</footer>
+
+<!-- Cart Modal -->
+<div id="cartModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
+  <div class="bg-[#18181b] rounded-xl p-6 w-full max-w-lg relative modal-content animated-border">
+    <button id="closeCart" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl">&times;</button>
+    <h3 class="text-xl font-bold mb-4">Your Cart</h3>
+    <div id="cartItems" class="mb-4"></div>
+    <div class="flex justify-between items-center mb-4">
+      <span class="font-semibold">Total:</span>
+      <span id="cartTotal" class="text-gold-500 font-bold"></span>
+    </div>
+    <button id="buyNowBtn" class="w-full px-4 py-3 rounded-md bg-gold-500 text-[#08080a] font-semibold mb-2">Buy Now</button>
+    <!-- Checkout Form (hidden by default) -->
+    <form id="checkoutForm" class="grid gap-3 mt-4 hidden">
+      <input name="fullname" placeholder="Full Name" class="p-3 rounded bg-transparent border border-[#ffffff10]" required>
+      <input type="email" name="email" placeholder="Email Address" class="p-3 rounded bg-transparent border border-[#ffffff10]" required>
+      <input name="address" placeholder="Shipping Address" class="p-3 rounded bg-transparent border border-[#ffffff10]" required>
+      <input name="phone" placeholder="Phone Number" class="p-3 rounded bg-transparent border border-[#ffffff10]" required>
+      <button type="submit" class="px-4 py-3 rounded bg-gold-500 text-[#08080a] font-semibold">Confirm Purchase</button>
+    </form>
+  </div>
+</div>
+
+<!-- Success Modal -->
+<div id="successModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
+  <div class="bg-[#18181b] rounded-xl p-6 w-full max-w-md relative text-center modal-content animated-border">
+    <h3 class="text-xl font-bold mb-4 text-gold-500">Purchase Successful!</h3>
+    <p id="successMessage" class="text-gray-300 mb-4"></p>
+    <button id="closeSuccess" class="px-4 py-2 rounded bg-gold-500 text-[#08080a] font-semibold">OK</button>
+  </div>
+</div>
+
+<!-- Product Detail Modal -->
+<div id="productModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
+  <div class="bg-[#18181b] rounded-xl p-6 w-full max-w-lg relative modal-content animated-border">
+    <button id="closeProduct" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl">&times;</button>
+    <div class="flex flex-col items-center">
+      <img id="productImage" src="" alt="" class="w-48 h-48 object-cover rounded-lg mb-4">
+      <h3 id="productName" class="text-2xl font-bold mb-2"></h3>
+      <span id="productBrand" class="text-gold-500 text-sm mb-2"></span>
+      <p id="productPrice" class="text-gold-500 font-semibold text-xl mb-4"></p>
+      <p id="productType" class="text-gray-300 mb-4"></p>
+      <button id="addToCartFromModal" class="px-6 py-3 rounded-md bg-gold-500 text-[#08080a] font-semibold hover:bg-gold-700 transition">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom styles here */
+
+.add-to-cart {
+  box-shadow: 0 0 10px #d4a01780, 0 0 20px #d4a01740;
+  animation: pulse 2s infinite;
+}
+.add-to-cart:hover {
+  box-shadow: 0 0 20px #d4a017, 0 0 40px #d4a01780;
+}
+
+/* Floating animation for product cards */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.product-card {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Fade-in animation for text */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+/* Pulse animation for buttons */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Slide-in animation for modals */
+@keyframes slideIn {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-content {
+  animation: slideIn 0.5s ease-out;
+}
+
+/* Glow effect for cart button */
+.cart-glow {
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px #d4a017; }
+  to { box-shadow: 0 0 20px #d4a017, 0 0 30px #d4a017; }
+}
+
+/* Typewriter effect for hero title */
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.typewriter {
+  overflow: hidden;
+  border-right: 2px solid #d4a017;
+  white-space: nowrap;
+  animation: typewriter 4s steps(45, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #d4a017; }
+}
+
+/* Bounce animation for titles */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+.bounce {
+  animation: bounce 2s infinite;
+}
+
+/* Rainbow color animation for hero title */
+@keyframes rainbow {
+  0% { color: #ff0000; }
+  14% { color: #ff7f00; }
+  28% { color: #ffff00; }
+  42% { color: #00ff00; }
+  57% { color: #0000ff; }
+  71% { color: #4b0082; }
+  85% { color: #9400d3; }
+  100% { color: #ff0000; }
+}
+
+.rainbow {
+  animation: rainbow 3s linear infinite, jump 2s ease-in-out infinite;
+}
+
+@keyframes jump {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Sliding Diagonals Background Effect */
+.bg {
+  animation: slide 3s ease-in-out infinite alternate;
+  background-image: linear-gradient(-60deg, #111 50%, #0b0b0c 50%);
+  bottom: 0;
+  left: -50%;
+  opacity: .7;
+  position: fixed;
+  right: -50%;
+  top: 0;
+  z-index: -1;
+}
+
+.bg2 {
+  animation-direction: alternate-reverse;
+  animation-duration: 4s;
+}
+
+.bg3 {
+  animation-duration: 5s;
+  background-image: linear-gradient(-60deg, #1a1a1c 50%, #d4a01733 50%);
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(-25%);
+  }
+  100% {
+    transform: translateX(25%);
+  }
+}
+
+/* Animated SVG Border */
+.animated-border {
+  border: 3px solid transparent;
+  border-image: url("data:image/svg+xml;charset=utf-8,%3Csvg width='100' height='100' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E %3Cstyle%3Epath%7Banimation:stroke 5s infinite linear%3B%7D%40keyframes stroke%7Bto%7Bstroke-dashoffset:776%3B%7D%7D%3C/style%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232d3561' /%3E%3Cstop offset='25%25' stop-color='%23c05c7e' /%3E%3Cstop offset='50%25' stop-color='%23f3826f' /%3E%3Cstop offset='100%25' stop-color='%23ffb961' /%3E%3C/linearGradient%3E %3Cpath d='M1.5 1.5 l97 0l0 97l-97 0 l0 -97' stroke-linecap='square' stroke='url(%23g)' stroke-width='3' stroke-dasharray='388'/%3E %3C/svg%3E") 1;
+}
+
+/* Glow effect for hero subtitle */
+.subtitle-glow {
+  text-shadow: 0 0 8px rgba(212, 160, 23, 0.4);
+}
+
+/* Animated character style for header title */
+.animate-character {
+  text-transform: uppercase;
+  background-image: linear-gradient(
+    -225deg,
+    #231557 0%,
+    #44107a 29%,
+    #ff1361 67%,
+    #fff800 100%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textclip 2s linear infinite;
+  display: inline-block;
+}
+
+@keyframes textclip {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Ball Reveal Hero Title Animation */
+.ball-reveal-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ball-reveal-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  white-space: nowrap;
+  font-weight: bold;
+  overflow: hidden;
+  color: #fff;
+  animation: textreveal 4s infinite alternate;
+}
+
+#ball {
+  position: absolute;
+  height: 98px;
+  width: 100px;
+  white-space: nowrap;
+  overflow: hidden;
+  background-color: #d4a017; /* Gold color */
+  border-radius: 50%;
+  animation: ballmove 4s infinite alternate;
+  z-index: 1;
+  box-shadow: 0px 3px 15px rgba(0,0,0,0.3);
+}
+
+@media (min-width: 640px) {
+  .ball-reveal-text {
+    font-size: 2.5rem;
+  }
+}
+
+@keyframes ballmove {
+  0%{transform: translate(-45vw, 8.5px) scale(0.1);}
+  10%{transform: translate(-45vw, 0) scale(0.5);}
+  40%{transform: translate(45vw, 0) scale(0.5);}
+  60%{transform: translate(43vw, 8.5px) scale(0.1);}
+  70%{transform: translate(43vw, 8.5px) scale(0.15);}
+  80%{transform: translate(43vw, 8.5px) scale(0.1);}
+  90%{transform: translate(43vw, 8.5px) scale(0.15);}
+  100%{transform: translate(43vw, 8.5px) scale(0.1);}
+}
+
+@keyframes textreveal {
+  0% {width: 0;}
+  10% {width: 0;}
+  40% {width: 100%;}
+  100% {width: 100%;}
+}

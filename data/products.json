@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "VGOD Cubano 60ml",
+    "brand": "VGOD",
+    "type": "e-juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/vgod-cubano-60ml_800x.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nasty Juice Bad Blood 60ml",
+    "brand": "Nasty Juice",
+    "type": "e-juice",
+    "price": 400,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/nasty-juice-bad-blood-60ml_800x.jpg"
+  },
+  {
+    "id": 3,
+    "name": "BLVK Unicorn UniApple 60ml",
+    "brand": "BLVK Unicorn",
+    "type": "e-juice",
+    "price": 380,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/blvk-unicorn-uniapple-60ml_800x.jpg"
+  },
+  {
+    "id": 4,
+    "name": "JUICE HEAD Watermelon Lime 100ml",
+    "brand": "Juice Head",
+    "type": "e-juice",
+    "price": 600,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/juice-head-watermelon-lime-100ml_800x.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Pod Juice Jewel Mint 30ml",
+    "brand": "Pod Juice",
+    "type": "pod juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/pod-juice-jewel-mint-30ml_800x.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Pod Juice Strawberry Watermelon 30ml",
+    "brand": "Pod Juice",
+    "type": "pod juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/pod-juice-strawberry-watermelon-30ml_800x.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Cloud Nurdz Grape Apple 100ml",
+    "brand": "Cloud Nurdz",
+    "type": "e-juice",
+    "price": 600,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/cloud-nurdz-grape-apple-100ml_800x.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dinner Lady Lemon Tart 60ml",
+    "brand": "Dinner Lady",
+    "type": "e-juice",
+    "price": 420,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/dinner-lady-lemon-tart-60ml_800x.jpg"
+  },
+  {
+    "id": 9,
+    "name": "SaltNic Mighty Mint 30ml",
+    "brand": "SaltNic",
+    "type": "pod juice",
+    "price": 320,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/saltnic-mighty-mint-30ml_800x.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Tokyo Banana Ice 30ml",
+    "brand": "Tokyo",
+    "type": "pod juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/tokyo-banana-ice-30ml_800x.jpg"
+  },
+  {
+    "id": 11,
+    "name": "RELX Pod Fresh Red (Watermelon)",
+    "brand": "RELX",
+    "type": "pod juice",
+    "price": 200,
+    "image": "https://relxnow.ph/cdn/shop/products/RELXPodProFreshRedWatermelon_800x.jpg"
+  },
+  {
+    "id": 12,
+    "name": "RELX Pod Classic Tobacco",
+    "brand": "RELX",
+    "type": "pod juice",
+    "price": 200,
+    "image": "https://relxnow.ph/cdn/shop/products/RELXPodProClassicTobacco_800x.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Stig Disposable Pod Mighty Mint",
+    "brand": "Stig",
+    "type": "pod juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/stig-mighty-mint_800x.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Stig Disposable Pod Lush Ice",
+    "brand": "Stig",
+    "type": "pod juice",
+    "price": 350,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/stig-lush-ice_800x.jpg"
+  },
+  {
+    "id": 15,
+    "name": "BLVK Unicorn Lychee 60ml",
+    "brand": "BLVK Unicorn",
+    "type": "e-juice",
+    "price": 380,
+    "image": "https://cdn.shopify.com/s/files/1/0271/0925/3831/products/blvk-unicorn-lychee-60ml_800x.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Black Elite V1 Pod Kit",
+    "brand": "Black Elite",
+    "type": "vape pod",
+    "price": 950,
+    "image": "https://ph-test-11.slatic.net/p/7e3d7e2c2c3e6e8b7e2e7e2c2c3e6e8b.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Black Elite V2 Pod Kit",
+    "brand": "Black Elite",
+    "type": "vape pod",
+    "price": 1200,
+    "image": "https://ph-test-11.slatic.net/p/5e3d7e2c2c3e6e8b7e2e7e2c2c3e6e8b.jpg"
+  }
+]
